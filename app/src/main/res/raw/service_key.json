@@ -1,0 +1,3 @@
+{
+  "_comment": "Placeholder for the Google Drive service-account key used by the developers' log-upload feature. The real credential is a secret and is intentionally not included. With this placeholder the project compiles; the log-upload path fails safely at runtime (handled by the surrounding try/catch)."
+}

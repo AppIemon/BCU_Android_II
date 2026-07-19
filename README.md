@@ -1,1 +1,2 @@
-# BCU_Android_II
+# BCU_Android
+Battle Cats Ultimate for Androids

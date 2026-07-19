@@ -1,0 +1,11 @@
+.gradle/*
+local.properties
+google-services.json
+keystore.jks
+**/*.DS_STORE
+
+/app/.cxx/*
+/app/.externalNativeBuild/*
+/app/release/*
+/build/*
+/.idea/
